@@ -14,13 +14,13 @@
         let
           engram = pkgs.buildGoModule rec {
             pname = "engram";
-            version = "3.9.1";
+            version = "3.10.0";
 
             src = pkgs.fetchFromGitHub {
               owner = "Gentleman-Programming";
               repo = "engram";
               rev = "v${version}";
-              hash = "sha256-L07yKSJne/05WqNV3i3N8rGZS9ec+o3cIyWCDOlX8/Q=";
+              hash = "sha256-U3SOM2VdjTYUep0IgNLVA/pTt6pqo9aCYkOVnvcDoEw=";
             };
 
             vendorHash = "sha256-7A9V3N9QNd/YXLKqhS4Mx6NrRu2d26B/IPVJHx9snK4=";
